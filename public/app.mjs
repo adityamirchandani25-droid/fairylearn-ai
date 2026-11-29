@@ -8,7 +8,7 @@ import { MAX_TROPHIES, shopItems, restoreWallet, trophyBalance, earnedTrophies, 
 import { createQuiz, selectChoice, checkAnswer, showHint, nextQuestion, quizScore, quizPassed, passingScore, protectRetry, removeDistractor, mixedQuestions } from './quiz.mjs';
 
 const app = document.querySelector('#app');
-let theme = read('fairylearn-theme') === 'night' ? 'night' : 'day';
+let theme = read('fairylearn-theme') === 'day' ? 'day' : 'night';
 document.documentElement.dataset.theme = theme;
 attachMotion(app);
 const stopInitialLoading = startLoading('Opening your next chapter…');
@@ -197,7 +197,7 @@ function toggleTheme() {
   theme = theme === 'day' ? 'night' : 'day';
   document.documentElement.dataset.theme = theme;
   store('fairylearn-theme', theme);
-  document.querySelector('meta[name="theme-color"]')?.setAttribute('content', theme === 'night' ? '#1a1816' : '#f7f7f5');
+  document.querySelector('meta[name="theme-color"]')?.setAttribute('content', theme === 'night' ? '#0e0b0d' : '#f7f7f5');
   app.querySelectorAll('.theme-toggle').forEach(button => {
     button.innerHTML = themeIcon();
     button.setAttribute('aria-label', `Switch to ${theme === 'day' ? 'night' : 'day'} mode`);

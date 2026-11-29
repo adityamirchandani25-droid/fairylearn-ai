@@ -15,7 +15,7 @@
 .page-legal .legal-toc-label { font-size: 14px; line-height: 21px; color: var(--color-stone); margin-bottom: 12px; padding-left: 12px; }
 .page-legal .legal-toc ol { display: grid; gap: 2px; }
 .page-legal .legal-toc a { display: flex; gap: 10px; align-items: baseline; padding: 6px 12px; border-radius: var(--radius-buttons); font-size: 15px; line-height: 22px; letter-spacing: -0.01em; color: var(--color-stone); transition: background-color var(--dur-fast) linear, color var(--dur-fast) linear; }
-.page-legal .legal-toc a:hover { color: var(--color-aubergine-ink); background: rgba(22, 15, 12, 0.04); }
+.page-legal .legal-toc a:hover { color: var(--color-aubergine-ink); background: rgba(241, 237, 232, 0.04); }
 .page-legal .legal-toc a.is-active { color: var(--color-aubergine-ink); background: var(--color-bone); }
 .page-legal .legal-toc-num { font-family: var(--font-mono); font-size: 12px; letter-spacing: 0.02em; color: var(--color-stone); flex: none; }
 
@@ -29,7 +29,7 @@
 .page-legal .legal-section ul { display: grid; gap: 8px; }
 .page-legal .legal-section li { position: relative; padding-left: 22px; }
 .page-legal .legal-section li::before { content: ''; position: absolute; left: 4px; top: 0.78em; width: 6px; height: 1px; background: var(--color-stone); }
-.page-legal .legal-section a { color: var(--color-aubergine-ink); text-decoration-color: rgba(27, 6, 36, 0.3); text-decoration-line: underline; }
+.page-legal .legal-section a { color: var(--color-aubergine-ink); text-decoration-color: rgba(241, 237, 232, 0.3); text-decoration-line: underline; }
 .page-legal .legal-section a:hover { text-decoration-color: currentColor; }
 .page-legal .legal-note { margin-top: 56px; padding: 20px 24px; border-radius: var(--radius-cards); background: var(--color-bone); font-size: 14px; line-height: 21px; color: var(--color-graphite); }
 

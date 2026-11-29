@@ -486,58 +486,58 @@ body{transition:background-color .28s cubic-bezier(.22,1,.36,1),color .28s cubic
 .theme-toggle:active{transform:scale(.94)}
 .theme-toggle svg{width:22px;height:22px;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;fill:none}
 .theme-toggle .theme-sparkle{position:absolute;right:-5px;top:-6px;font-size:16px;line-height:1;color:#898683;letter-spacing:-0.16px}
-:root[data-theme=night]{color-scheme:dark;--paper:#171b23;--ink:#f3f1ed;--muted:#b6beca;--purple:#c5a9ed;--purple-dark:#9773cb;--line:#3b4350;--lavender:#292a3b}
-:root[data-theme=night] .theme-toggle{background:#292421;border-color:rgba(247, 247, 245, 0.12);color:#f7f7f5}
-:root[data-theme=night] .theme-toggle .theme-sparkle{color:#b4aea9}
-:root[data-theme=night] .logo-image{background:#edece7;border-radius:8px}
+:root[data-theme=night]{color-scheme:dark;--paper:#0e0b0d;--ink:#f1ede8;--muted:#9a958f;--purple:#c5a9ed;--purple-dark:#9773cb;--line:rgba(241,237,232,.1);--lavender:#171319}
+:root[data-theme=night] .theme-toggle{background:var(--card-hi);border-color:rgba(241,237,232, 0.12);color:#f4f1ec}
+:root[data-theme=night] .theme-toggle .theme-sparkle{color:#9a958f}
+:root[data-theme=night] .logo-image{background:#f4f1ec;border-radius:8px}
 :root[data-theme=night] .logo-image img{mix-blend-mode:normal}
-:root[data-theme=night] nav,:root[data-theme=night] .header-note,:root[data-theme=night] .text-button,:root[data-theme=night] .back-link,:root[data-theme=night] .demo-link{color:#f7f7f5}
-:root[data-theme=night] .button.purple{background:#3a3431;color:#f7f7f5}
-:root[data-theme=night] .button.purple:hover{background:#edece7}
-:root[data-theme=night] .button.dark{background:#292421;color:#f7f7f5}
-:root[data-theme=night] .button.dark:hover{background:#292421}
-:root[data-theme=night] .button.outline{border-color:rgba(247, 247, 245, 0.12);background:#1a1816;color:#f7f7f5}
+:root[data-theme=night] nav,:root[data-theme=night] .header-note,:root[data-theme=night] .text-button,:root[data-theme=night] .back-link,:root[data-theme=night] .demo-link{color:#f4f1ec}
+:root[data-theme=night] .button.purple{background:#352d37;color:#f4f1ec}
+:root[data-theme=night] .button.purple:hover{background:#f4f1ec}
+:root[data-theme=night] .button.dark{background:var(--card-hi);color:#f4f1ec}
+:root[data-theme=night] .button.dark:hover{background:var(--card-hi)}
+:root[data-theme=night] .button.outline{border-color:rgba(241,237,232, 0.12);background:var(--card);color:#f4f1ec}
 :root[data-theme=night] .eyebrow,:root[data-theme=night] .question-topline,:root[data-theme=night] .question-count{color:var(--muted)}
 :root[data-theme=night] .hero-copy>p,:root[data-theme=night] .hero-caption,:root[data-theme=night] .section-intro>p,:root[data-theme=night] .steps-grid p,:root[data-theme=night] .paths-section>p,:root[data-theme=night] .level-preview p,:root[data-theme=night] .auth-aside>p,:root[data-theme=night] .auth-panel>p,:root[data-theme=night] .question-subtitle,:root[data-theme=night] .onboarding-intro p,:root[data-theme=night] .question-card .question-subtitle,:root[data-theme=night] .option small,:root[data-theme=night] .dashboard-greeting p,:root[data-theme=night] .curriculum-heading p,:root[data-theme=night] .lesson-content>p,:root[data-theme=night] .tutor-banner p{color:var(--ink-60)}
-:root[data-theme=night] .illustration{background:radial-gradient(ellipse at 50% 55%,rgba(58, 52, 49, 0.212),transparent 69%)}
-:root[data-theme=night] .float-tag{background:#1a1816;border-color:rgba(247, 247, 245, 0.12);color:#f7f7f5}
+:root[data-theme=night] .illustration{background:radial-gradient(ellipse at 50% 55%,rgba(42,35,44,.35),transparent 69%)}
+:root[data-theme=night] .float-tag{background:var(--card);border-color:rgba(241,237,232, 0.12);color:#f4f1ec}
 :root[data-theme=night] .value-strip,:root[data-theme=night] footer p,:root[data-theme=night] footer>span{color:var(--ink-60)}
-:root[data-theme=night] .steps-grid article,:root[data-theme=night] .lesson{background:#1a1816;border-color:rgba(247, 247, 245, 0.12)}
-:root[data-theme=night] .paths-section{background:#1a1816}
-:root[data-theme=night] .level-preview>div+div,:root[data-theme=night] .level-preview>div:nth-child(even){border-color:rgba(247, 247, 245, 0.12)}
-:root[data-theme=night] .auth-panel .notice,:root[data-theme=night] .preview-notice{background:#292421;border-color:rgba(247, 247, 245, 0.12);color:#f7f7f5}
+:root[data-theme=night] .steps-grid article,:root[data-theme=night] .lesson{background:var(--card);border-color:rgba(241,237,232, 0.12)}
+:root[data-theme=night] .paths-section{background:var(--card)}
+:root[data-theme=night] .level-preview>div+div,:root[data-theme=night] .level-preview>div:nth-child(even){border-color:rgba(241,237,232, 0.12)}
+:root[data-theme=night] .auth-panel .notice,:root[data-theme=night] .preview-notice{background:var(--card-hi);border-color:rgba(241,237,232, 0.12);color:#f4f1ec}
 :root[data-theme=night] .auth-panel .privacy-note,:root[data-theme=night] .auth-panel .auth-switch,:root[data-theme=night] .divider{color:var(--ink-60)}
-:root[data-theme=night] input{background:#1a1816;border-color:rgba(247, 247, 245, 0.12);color:#f7f7f5}
-:root[data-theme=night] input::placeholder{color:#b4aea9}
-:root[data-theme=night] .question-card{background:#1a1816;border-color:rgba(247, 247, 245, 0.12);box-shadow:none}
-:root[data-theme=night] .question-card .question-controls{border-color:rgba(247, 247, 245, 0.12)}
-:root[data-theme=night] .question-card .option{background:#1a1816;border-color:rgba(247, 247, 245, 0.12)}
-:root[data-theme=night] .question-card .option:hover{background:#292421;border-color:rgba(247, 247, 245, 0.12)}
-:root[data-theme=night] .question-card .option.selected{background:#292421;border-color:rgba(247, 247, 245, 0.12);box-shadow:none}
-:root[data-theme=night] .question-card .option-icon{background:#292421;color:#f7f7f5}
-:root[data-theme=night] .question-card .option.selected .option-icon{background:#3a3431;color:#f7f7f5}
-:root[data-theme=night] .radio-mark{border-color:rgba(247, 247, 245, 0.12)}
-:root[data-theme=night] .question-dot{background:#160f0c;border-color:rgba(247, 247, 245, 0.12)}
-:root[data-theme=night] .question-dot.current{border-color:rgba(247, 247, 245, 0.12);box-shadow:none}
-:root[data-theme=night] .question-dot.answered{background:#edece7;border-color:rgba(247, 247, 245, 0.12)}
-:root[data-theme=night] .question-dots:before{background:#292421}
-:root[data-theme=night] .fairy-guide,:root[data-theme=night] .fairy-logo{background:#edece7}
-:root[data-theme=night] .fairy-guide{border-color:rgba(247, 247, 245, 0.12);box-shadow:none}
-:root[data-theme=night] .fairy-halo{border-color:rgba(247, 247, 245, 0.12)}
-:root[data-theme=night] .fairy-tip{background:#292421;border-color:rgba(247, 247, 245, 0.12);box-shadow:none}
-:root[data-theme=night] .fairy-tip-heading,:root[data-theme=night] .fairy-tip-heading button{color:#f7f7f5}
-:root[data-theme=night] .fairy-tip p{color:#f7f7f5}
-:root[data-theme=night] .personal-plan{background:#1a1816;border-color:rgba(247, 247, 245, 0.12)}
-:root[data-theme=night] .personal-plan p,:root[data-theme=night] .plan-tags span{color:#f7f7f5}
-:root[data-theme=night] .plan-tags span{border-color:rgba(247, 247, 245, 0.12)}
-:root[data-theme=night] .path-badge{background:#292421;border-color:rgba(247, 247, 245, 0.12)}
-:root[data-theme=night] .path-badge small,:root[data-theme=night] .path-badge strong{color:#f7f7f5}
-:root[data-theme=night] .coming-pill{border-color:rgba(247, 247, 245, 0.12);color:#f7f7f5}
-:root[data-theme=night] .level-tabs small{background:#292421;color:#f7f7f5}
-:root[data-theme=night] .lesson-buttons button{border-color:rgba(247, 247, 245, 0.12);color:#f7f7f5}
-:root[data-theme=night] .tutor-banner{border-color:rgba(247, 247, 245, 0.12)}
-:root[data-theme=night] .loading-status{background:#1a1816;border-color:rgba(247, 247, 245, 0.12)}
-:root[data-theme=night] .loading-copy{color:#f7f7f5}
+:root[data-theme=night] input{background:var(--mist);border-color:rgba(241,237,232, 0.12);color:#f4f1ec}
+:root[data-theme=night] input::placeholder{color:#9a958f}
+:root[data-theme=night] .question-card{background:var(--card);border-color:rgba(241,237,232, 0.12);box-shadow:none}
+:root[data-theme=night] .question-card .question-controls{border-color:rgba(241,237,232, 0.12)}
+:root[data-theme=night] .question-card .option{background:var(--card);border-color:rgba(241,237,232, 0.12)}
+:root[data-theme=night] .question-card .option:hover{background:var(--card-hi);border-color:rgba(241,237,232, 0.12)}
+:root[data-theme=night] .question-card .option.selected{background:var(--card-hi);border-color:rgba(241,237,232, 0.12);box-shadow:none}
+:root[data-theme=night] .question-card .option-icon{background:var(--card-hi);color:#f4f1ec}
+:root[data-theme=night] .question-card .option.selected .option-icon{background:#352d37;color:#f4f1ec}
+:root[data-theme=night] .radio-mark{border-color:rgba(241,237,232, 0.12)}
+:root[data-theme=night] .question-dot{background:#201a22;border-color:rgba(241,237,232, 0.12)}
+:root[data-theme=night] .question-dot.current{border-color:rgba(241,237,232, 0.12);box-shadow:none}
+:root[data-theme=night] .question-dot.answered{background:#f4f1ec;border-color:rgba(241,237,232, 0.12)}
+:root[data-theme=night] .question-dots:before{background:var(--card-hi)}
+:root[data-theme=night] .fairy-guide,:root[data-theme=night] .fairy-logo{background:#f4f1ec}
+:root[data-theme=night] .fairy-guide{border-color:rgba(241,237,232, 0.12);box-shadow:none}
+:root[data-theme=night] .fairy-halo{border-color:rgba(241,237,232, 0.12)}
+:root[data-theme=night] .fairy-tip{background:var(--card-hi);border-color:rgba(241,237,232, 0.12);box-shadow:none}
+:root[data-theme=night] .fairy-tip-heading,:root[data-theme=night] .fairy-tip-heading button{color:#f4f1ec}
+:root[data-theme=night] .fairy-tip p{color:#f4f1ec}
+:root[data-theme=night] .personal-plan{background:var(--card);border-color:rgba(241,237,232, 0.12)}
+:root[data-theme=night] .personal-plan p,:root[data-theme=night] .plan-tags span{color:#f4f1ec}
+:root[data-theme=night] .plan-tags span{border-color:rgba(241,237,232, 0.12)}
+:root[data-theme=night] .path-badge{background:var(--card-hi);border-color:rgba(241,237,232, 0.12)}
+:root[data-theme=night] .path-badge small,:root[data-theme=night] .path-badge strong{color:#f4f1ec}
+:root[data-theme=night] .coming-pill{border-color:rgba(241,237,232, 0.12);color:#f4f1ec}
+:root[data-theme=night] .level-tabs small{background:var(--card-hi);color:#f4f1ec}
+:root[data-theme=night] .lesson-buttons button{border-color:rgba(241,237,232, 0.12);color:#f4f1ec}
+:root[data-theme=night] .tutor-banner{border-color:rgba(241,237,232, 0.12)}
+:root[data-theme=night] .loading-status{background:var(--card);border-color:rgba(241,237,232, 0.12)}
+:root[data-theme=night] .loading-copy{color:#f4f1ec}
 @media(max-width:760px){.simple-header-actions{gap:12px}
 .simple-header-actions .header-note{max-width:120px}
 .theme-toggle{width:38px;height:38px;padding:7px}
@@ -604,17 +604,17 @@ body{transition:background-color .28s cubic-bezier(.22,1,.36,1),color .28s cubic
 .prompt-lab label{margin-bottom:10px}
 .prompt-lab input{background:#ffffff;width:100%}
 .prompt-preview{padding:16px;border-radius:8px;border:1px dashed rgba(22, 15, 12, 0.22);background:#ffffff;font-size:14px;line-height:1.7;min-height:58px}
-:root[data-theme=night] .course-teaser,:root[data-theme=night] .course-hero{background:linear-gradient(125deg,#292421,#1a1816);border-color:rgba(247, 247, 245, 0.12)}
-:root[data-theme=night] .course-module,:root[data-theme=night] .quiz-choice{background:#1a1816;border-color:rgba(247, 247, 245, 0.12)}
+:root[data-theme=night] .course-teaser,:root[data-theme=night] .course-hero{background:linear-gradient(125deg,var(--card-hi),var(--card));border-color:rgba(241,237,232, 0.12)}
+:root[data-theme=night] .course-module,:root[data-theme=night] .quiz-choice{background:var(--card);border-color:rgba(241,237,232, 0.12)}
 :root[data-theme=night] .course-hero>p,:root[data-theme=night] .lesson-heading>p,:root[data-theme=night] .course-module p,:root[data-theme=night] .course-teaser p,:root[data-theme=night] .lesson-copy p{color:var(--ink-60)}
-:root[data-theme=night] .course-badge{background:#1a1816;border-color:rgba(247, 247, 245, 0.12);color:#f7f7f5}
-:root[data-theme=night] .course-badge.earned{background:#292421;border-color:rgba(247, 247, 245, 0.12);color:#f7f7f5}
-:root[data-theme=night] .course-progress-track{background:#3a3431}
-:root[data-theme=night] .lesson-check,:root[data-theme=night] .prompt-lab{background:#1a1816;border-color:rgba(247, 247, 245, 0.12)}
-:root[data-theme=night] .quiz-choice:hover,:root[data-theme=night] .quiz-choice.selected{background:#292421;border-color:rgba(247, 247, 245, 0.12)}
-:root[data-theme=night] .try-it{background:#1a1816}
-:root[data-theme=night] .try-it strong,:root[data-theme=night] #quiz-feedback.correct{color:#f7f7f5}
-:root[data-theme=night] .prompt-preview{background:#1a1816;border-color:rgba(247, 247, 245, 0.12)}
+:root[data-theme=night] .course-badge{background:var(--card);border-color:rgba(241,237,232, 0.12);color:#f4f1ec}
+:root[data-theme=night] .course-badge.earned{background:var(--card-hi);border-color:rgba(241,237,232, 0.12);color:#f4f1ec}
+:root[data-theme=night] .course-progress-track{background:#352d37}
+:root[data-theme=night] .lesson-check,:root[data-theme=night] .prompt-lab{background:var(--card);border-color:rgba(241,237,232, 0.12)}
+:root[data-theme=night] .quiz-choice:hover,:root[data-theme=night] .quiz-choice.selected{background:var(--card-hi);border-color:rgba(241,237,232, 0.12)}
+:root[data-theme=night] .try-it{background:var(--card)}
+:root[data-theme=night] .try-it strong,:root[data-theme=night] #quiz-feedback.correct{color:#f4f1ec}
+:root[data-theme=night] .prompt-preview{background:var(--card);border-color:rgba(241,237,232, 0.12)}
 @media(max-width:900px){.course-grid{grid-template-columns:1fr 1fr}
 .lesson-body{grid-template-columns:1fr}
 .lesson-check{position:static;max-width:650px}}
@@ -664,14 +664,14 @@ body{transition:background-color .28s cubic-bezier(.22,1,.36,1),color .28s cubic
 .unit-test-card h2{font-size:24px;line-height:1.25;letter-spacing:-0.48px}
 .unit-test-card p{font-size:14px;color:var(--muted);margin-top:5px}
 .unit-test-card .button{margin-left:auto;flex:none}
-:root[data-theme=night] .quiz-dot{background:#292421}
-:root[data-theme=night] .quiz-dot.current{background:#edece7;box-shadow:none}
-:root[data-theme=night] .quiz-choice.wrong{background:#1a1816;border-color:rgba(247, 247, 245, 0.12);color:#f7f7f5}
-:root[data-theme=night] .quiz-choice.correct{background:#1a1816;border-color:rgba(247, 247, 245, 0.12);color:#f7f7f5}
-:root[data-theme=night] .quiz-hint{background:#1a1816;border-color:rgba(247, 247, 245, 0.12);color:#f7f7f5}
-:root[data-theme=night] #quiz-feedback.wrong{color:#f7f7f5}
-:root[data-theme=night] .unit-test-card{background:#1a1816;border-color:rgba(247, 247, 245, 0.12)}
-:root[data-theme=night] .unit-test-card p,:root[data-theme=night] .quiz-result p{color:#f7f7f5}
+:root[data-theme=night] .quiz-dot{background:var(--card-hi)}
+:root[data-theme=night] .quiz-dot.current{background:#f4f1ec;box-shadow:none}
+:root[data-theme=night] .quiz-choice.wrong{background:var(--card);border-color:rgba(241,237,232, 0.12);color:#f4f1ec}
+:root[data-theme=night] .quiz-choice.correct{background:var(--card);border-color:rgba(241,237,232, 0.12);color:#f4f1ec}
+:root[data-theme=night] .quiz-hint{background:var(--card);border-color:rgba(241,237,232, 0.12);color:#f4f1ec}
+:root[data-theme=night] #quiz-feedback.wrong{color:#f4f1ec}
+:root[data-theme=night] .unit-test-card{background:var(--card);border-color:rgba(241,237,232, 0.12)}
+:root[data-theme=night] .unit-test-card p,:root[data-theme=night] .quiz-result p{color:#f4f1ec}
 @media(max-width:760px){.unit-test-card{flex-wrap:wrap;padding:22px}
 .unit-test-card .button{margin-left:0;width:100%;justify-content:space-between}}
 @media(prefers-reduced-motion:reduce){.quiz-dot,.quiz-choice{transition:none}}
@@ -685,7 +685,7 @@ body{transition:background-color .28s cubic-bezier(.22,1,.36,1),color .28s cubic
 .references-page li::marker{color:var(--purple)}
 .references-page li a{color:var(--purple);font-weight:500;text-decoration:underline;text-underline-offset:3px}
 .references-page li p{font-size:14px;color:var(--muted);margin:3px 0 0}
-:root[data-theme=night] .references-page li p{color:#f7f7f5}
+:root[data-theme=night] .references-page li p{color:#f4f1ec}
 @media(max-width:760px){.references-page{padding:37px 24px 60px}
 .references-header{gap:12px}
 .references-header .brand{font-size:18px;letter-spacing:-0.18px}
@@ -700,8 +700,8 @@ body{transition:background-color .28s cubic-bezier(.22,1,.36,1),color .28s cubic
 .references-header .brand{font-size:18px;letter-spacing:-0.18px}}
 .ai-lesson-note{display:inline-block;margin-top:17px!important;padding:9px 13px;border:1px solid rgba(22, 15, 12, 0.1);border-radius:8px;background:#edece7;color:#766a7c!important;font-size:12px!important;line-height:1.6}
 .lesson-buttons button:not(:disabled):hover{border-color:rgba(22, 15, 12, 0.22);background:#edece7}
-:root[data-theme=night] .ai-lesson-note{background:#292421;border-color:rgba(247, 247, 245, 0.12);color:#f7f7f5!important}
-:root[data-theme=night] .lesson-buttons button:not(:disabled):hover{background:#292421;border-color:rgba(247, 247, 245, 0.12)}
+:root[data-theme=night] .ai-lesson-note{background:var(--card-hi);border-color:rgba(241,237,232, 0.12);color:#f4f1ec!important}
+:root[data-theme=night] .lesson-buttons button:not(:disabled):hover{background:var(--card-hi);border-color:rgba(241,237,232, 0.12)}
 .verification-email{overflow-wrap:anywhere;color:var(--ink)}
 .journey-dashboard{max-width:1120px;margin:48px auto 70px;padding:0 28px}
 .journey-dashboard .dashboard-greeting{align-items:center;margin-bottom:30px}
@@ -781,8 +781,8 @@ body{transition:background-color .28s cubic-bezier(.22,1,.36,1),color .28s cubic
 .guide-unavailable{padding:18px;font-size:14px;color:var(--muted)}
 .guide-unavailable .button{margin-top:15px}
 :root[data-theme=night] .journey-track{stroke:#6f6863}
-:root[data-theme=night] .is-upcoming .lesson-circle{background:#1a1816;color:#b4aea9;box-shadow:none}
-:root[data-theme=night] .is-complete .lesson-circle{background:#292421;color:#f7f7f5;box-shadow:none}
+:root[data-theme=night] .is-upcoming .lesson-circle{background:var(--card);color:#9a958f;box-shadow:none}
+:root[data-theme=night] .is-complete .lesson-circle{background:var(--card-hi);color:#f4f1ec;box-shadow:none}
 :root[data-theme=night] .lesson-circle{border-color:var(--paper)}
 @media(max-width:760px){.journey-dashboard{padding:0;margin:30px 20px 50px}
 .journey-dashboard .dashboard-greeting{align-items:flex-start;gap:12px}
@@ -887,15 +887,15 @@ body{transition:background-color .28s cubic-bezier(.22,1,.36,1),color .28s cubic
 :root[data-trail=gold] .journey-track-shadow{stroke:#898683}
 :root[data-trail=gold] .journey-track{stroke:#160f0c}
 :root[data-trail=gold] .is-next .lesson-circle{background:#160f0c;color:white;box-shadow:none}
-:root[data-theme=night] .trophy-pocket,:root[data-theme=night] .shop-wallet{background:#1a1816;border-color:rgba(247, 247, 245, 0.12);color:#f7f7f5}
-:root[data-theme=night] .rewards-bar{background:#1a1816;border-color:rgba(247, 247, 245, 0.12)}
-:root[data-theme=night] .rewards-cup{background:#292421;color:#b4aea9}
-:root[data-theme=night] .rewards-copy p,:root[data-theme=night] .shop-wallet>p{color:#b4aea9}
-:root[data-theme=night] .rewards-copy .eyebrow,:root[data-theme=night] .shop-wallet span,:root[data-theme=night] .shop-price{color:#b4aea9}
-:root[data-theme=night] .shop-item-icon.retry-charm{background:#292421;color:#f7f7f5}
-:root[data-theme=night] .shop-item-icon.focus-lens{background:#292421;color:#b4aea9}
-:root[data-theme=night] .shop-item-icon.golden-trail{background:#1a1816;color:#b4aea9}
-:root[data-theme=night][data-trail=gold] .journey-track-shadow{stroke:#292421}
+:root[data-theme=night] .trophy-pocket,:root[data-theme=night] .shop-wallet{background:var(--card);border-color:rgba(241,237,232, 0.12);color:#f4f1ec}
+:root[data-theme=night] .rewards-bar{background:var(--card);border-color:rgba(241,237,232, 0.12)}
+:root[data-theme=night] .rewards-cup{background:var(--card-hi);color:#9a958f}
+:root[data-theme=night] .rewards-copy p,:root[data-theme=night] .shop-wallet>p{color:#9a958f}
+:root[data-theme=night] .rewards-copy .eyebrow,:root[data-theme=night] .shop-wallet span,:root[data-theme=night] .shop-price{color:#9a958f}
+:root[data-theme=night] .shop-item-icon.retry-charm{background:var(--card-hi);color:#f4f1ec}
+:root[data-theme=night] .shop-item-icon.focus-lens{background:var(--card-hi);color:#9a958f}
+:root[data-theme=night] .shop-item-icon.golden-trail{background:var(--card);color:#9a958f}
+:root[data-theme=night][data-trail=gold] .journey-track-shadow{stroke:var(--card-hi)}
 @media(max-width:760px){.rewards-bar{gap:13px;padding:20px;flex-wrap:wrap}
 .rewards-cup{width:45px;height:45px;border-radius:16px}
 .rewards-cup svg{width:26px;height:26px}
@@ -962,7 +962,7 @@ body{transition:background-color .28s cubic-bezier(.22,1,.36,1),color .28s cubic
 .standalone-quiz-panel{position:static;max-width:660px;margin:auto;padding:28px 32px}
 .standalone-quiz-panel h2{font-size:24px;line-height:1.5;margin-top:22px;letter-spacing:-0.48px}
 .standalone-quiz-panel .quiz-choice{padding:15px;font-size:16px;letter-spacing:-0.16px}
-:root[data-theme=night] .quiz-invitation-icon,:root[data-theme=night] .quiz-mixed-symbol{border-color:rgba(247, 247, 245, 0.12)}
+:root[data-theme=night] .quiz-invitation-icon,:root[data-theme=night] .quiz-mixed-symbol{border-color:rgba(241,237,232, 0.12)}
 @media(min-width:761px) and (max-width:1050px){.header nav>a{display:none}
 .header nav{gap:18px}}
 @media(max-width:760px){.quiz-invitation{padding:22px;gap:14px;flex-wrap:wrap}
@@ -1046,10 +1046,10 @@ body{transition:background-color .28s cubic-bezier(.22,1,.36,1),color .28s cubic
 :root[data-crown=on] .header .brand:after{font-size:18px;margin-left:0;letter-spacing:-0.18px}
 .journey-finish h2{font-size:24px;letter-spacing:-0.48px}}
 :root[data-accent=sage] .lesson-check,:root[data-accent=ocean] .lesson-check{background:var(--lavender)}
-:root[data-theme=night][data-accent=sage] .button.purple{background:#3a3431;color:white}
-:root[data-theme=night][data-accent=sage] .button.purple:hover{background:#3a3431}
-:root[data-theme=night][data-accent=ocean] .button.purple{background:#3a3431;color:white}
-:root[data-theme=night][data-accent=ocean] .button.purple:hover{background:#3a3431}
+:root[data-theme=night][data-accent=sage] .button.purple{background:#352d37;color:white}
+:root[data-theme=night][data-accent=sage] .button.purple:hover{background:#352d37}
+:root[data-theme=night][data-accent=ocean] .button.purple{background:#352d37;color:white}
+:root[data-theme=night][data-accent=ocean] .button.purple:hover{background:#352d37}
 :root[data-theme=night][data-accent] .shop-item .button:disabled{background:var(--lavender);color:var(--muted)}
 :root[data-theme=night] .shop-categories button[aria-pressed=true],:root[data-theme=night] .guide-launcher{color:var(--paper)}
 .stop-caption h3{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:3;overflow:hidden}
@@ -1081,7 +1081,7 @@ button:focus-visible,a:focus-visible,input:focus-visible,textarea:focus-visible{
 .trophy-pocket{min-height:40px;padding:7px 13px;background:linear-gradient(160deg,#edece7,#dcdad3);border:1px solid rgba(22, 15, 12, 0.1);color:#766a7c;box-shadow:none;font-variant-numeric:tabular-nums;gap:7px}
 .trophy-pocket svg{width:19px;height:19px}
 .trophy-pocket [data-trophy-balance]{font-size:14px}
-:root[data-theme=night] .trophy-pocket{background:linear-gradient(160deg,#292421,#1a1816);border-color:rgba(247, 247, 245, 0.12);color:#f7f7f5}
+:root[data-theme=night] .trophy-pocket{background:linear-gradient(160deg,var(--card-hi),var(--card));border-color:rgba(241,237,232, 0.12);color:#f4f1ec}
 .quest-dashboard{max-width:1260px;margin:34px auto 65px;padding:0 24px}
 .quest-welcome{display:flex;align-items:center;justify-content:space-between;gap:24px;margin-bottom:24px}
 .quest-welcome h1{font-size:clamp(2rem,3.3vw,2.8rem);line-height:1.18;letter-spacing:-1.5px;margin-top:10px}
@@ -1262,11 +1262,11 @@ button:focus-visible,a:focus-visible,input:focus-visible,textarea:focus-visible{
 #toast{border-radius:24px;padding:15px 23px;background:var(--play-glass);border:1px solid var(--play-edge);color:var(--ink);backdrop-filter:blur(24px);-webkit-backdrop-filter:blur(24px);box-shadow:none;font-size:14px;max-width:min(570px,calc(100% - 32px));text-align:center;line-height:1.65;z-index:110}
 #toast.is-achievement{border-color:color-mix(in srgb,rgba(22, 15, 12, 0.22) 35%,var(--line))}
 #toast.is-achievement:before{content:'✦';display:inline-block;margin-right:9px;color:#766a7c;font-size:18px;vertical-align:middle;letter-spacing:-0.18px}
-:root[data-theme=night] .quest-board .is-complete .lesson-circle{background:linear-gradient(145deg,#292421,#292421);color:#f7f7f5;box-shadow:none}
-:root[data-theme=night] .quest-board .is-upcoming .lesson-circle{background:linear-gradient(145deg,#292421,#1a1816);color:#f7f7f5;box-shadow:none}
-:root[data-theme=night] .rewards-bar{background:linear-gradient(120deg,#1a1816,#1a1816);border-color:rgba(247, 247, 245, 0.12)}
-:root[data-theme=night] .rewards-cup{background:linear-gradient(140deg,#292421,#1a1816);border-color:rgba(247, 247, 245, 0.12)}
-:root[data-theme=night] .shop-wallet{background:linear-gradient(120deg,#1a1816,#1a1816);border-color:rgba(247, 247, 245, 0.12)}
+:root[data-theme=night] .quest-board .is-complete .lesson-circle{background:linear-gradient(145deg,var(--card-hi),var(--card-hi));color:#f4f1ec;box-shadow:none}
+:root[data-theme=night] .quest-board .is-upcoming .lesson-circle{background:linear-gradient(145deg,var(--card-hi),var(--card));color:#f4f1ec;box-shadow:none}
+:root[data-theme=night] .rewards-bar{background:linear-gradient(120deg,var(--card),var(--card));border-color:rgba(241,237,232, 0.12)}
+:root[data-theme=night] .rewards-cup{background:linear-gradient(140deg,var(--card-hi),var(--card));border-color:rgba(241,237,232, 0.12)}
+:root[data-theme=night] .shop-wallet{background:linear-gradient(120deg,var(--card),var(--card));border-color:rgba(241,237,232, 0.12)}
 :root[data-theme=night] .guide-launcher{color:var(--ink)}
 :root[data-theme=night] .shop-categories button[aria-pressed=true]{color:var(--ink)}
 @media(max-width:1050px){.quest-board{grid-template-columns:minmax(0,1fr) 240px;gap:18px}
@@ -1469,7 +1469,8 @@ button:focus-visible,a:focus-visible,input:focus-visible,textarea:focus-visible{
 @media(prefers-reduced-transparency:reduce){.sheet-exit-veil{backdrop-filter:none;-webkit-backdrop-filter:none}}
 /* ───────────────────────────────────────────────────────────────────────────
    Design system layer — aligns the app with the marketing site (site/styles/00-tokens.css):
-   Linen canvas, white cards with a 1px inset ring, Bone panels, Espresso actions,
+   Linen canvas, white cards with a 1px inset ring, Bone panels, Espresso actions (night, the
+   default, inverts them exactly as the site's night palette does),
    one grotesk (Inter Var, 400/500), 999px pills, no drop shadows.
    ─────────────────────────────────────────────────────────────────────────── */
 @font-face{font-family:'Inter Var';src:url('/assets/fonts/inter-var.woff2') format('woff2');font-weight:100 900;font-style:normal;font-display:block}
@@ -1487,10 +1488,11 @@ button:focus-visible,a:focus-visible,input:focus-visible,textarea:focus-visible{
   --play-surface:#ffffff;--play-glass:rgba(255,255,255,.86);--play-shadow:none;--play-edge:rgba(22,15,12,.08);
 }
 :root[data-theme=night]{
-  --paper:#1a1816;--ink:#f7f7f5;--muted:#b4aea9;--purple:#f7f7f5;--purple-dark:rgba(247,247,245,.8);
-  --line:rgba(247,247,245,.12);--lavender:#292421;--card:#221e1b;--bone:#292421;--mist:#2e2926;
-  --signal-ink:#a8dd7a;--ring:rgba(255,255,255,.06) 0 0 0 1px inset;
-  --play-surface:#221e1b;--play-glass:rgba(34,30,27,.88);--play-shadow:none;--play-edge:rgba(247,247,245,.08);
+  --paper:#0e0b0d;--ink:#f1ede8;--muted:#9a958f;--purple:#f4f1ec;--purple-dark:rgba(244,241,236,.84);
+  --line:rgba(241,237,232,.1);--lavender:#171319;--card:#201a22;--card-hi:#2a232c;--bone:#171319;--mist:#120e13;
+  --stone:#9a958f;--graphite:#c4beb7;--espresso:#f4f1ec;
+  --signal-ink:#9ee35d;--ring:rgba(255,255,255,.06) 0 0 0 1px inset;
+  --play-surface:#201a22;--play-glass:rgba(32,26,34,.86);--play-shadow:none;--play-edge:rgba(241,237,232,.08);
 }
 /* Perk accent themes stay, as quiet ink tints instead of bright fills. */
 :root[data-accent=sage]{--purple:#25321f;--purple-dark:#36452f;--lavender:#e9ebe3}
@@ -1504,7 +1506,7 @@ h1,h2,h3,h4{font-family:var(--sans);font-weight:400;color:var(--ink)}
 em{font-style:normal;color:inherit;font-weight:inherit}
 strong,b{font-weight:500}
 ::selection{background:#1b0624;color:#fff}
-:root[data-theme=night] ::selection{background:#f7f7f5;color:#160f0c}
+:root[data-theme=night] ::selection{background:#f4f1ec;color:#201a22}
 button:focus-visible,a:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible{outline:2px solid var(--purple);outline-offset:3px}
 
 /* Display and headings follow the scale (display 72 / heading-lg 44 / heading 32 / subheading 24). */
@@ -1541,7 +1543,7 @@ button:focus-visible,a:focus-visible,input:focus-visible,textarea:focus-visible,
 .dark:hover:not(:disabled),.purple:hover:not(:disabled){background:var(--purple-dark)}
 .button.outline,.outline{background:transparent;color:var(--ink);border:1px solid rgba(22,15,12,.14)}
 .button.outline:hover:not(:disabled),.outline:hover:not(:disabled){border-color:rgba(22,15,12,.42);background:transparent}
-:root[data-theme=night] .button.outline,:root[data-theme=night] .outline{border-color:rgba(247,247,245,.2)}
+:root[data-theme=night] .button.outline,:root[data-theme=night] .outline{border-color:rgba(241,237,232,.2)}
 .inline-button,.text-button,.back-link,.demo-link{color:var(--ink);font-weight:400;text-decoration:underline;text-decoration-color:transparent;text-underline-offset:3px;transition:text-decoration-color .2s linear}
 .inline-button:hover,.text-button:hover,.back-link:hover,.demo-link:hover{text-decoration-color:currentColor}
 .full{width:100%}
@@ -1584,7 +1586,7 @@ input:not([type=checkbox]):not([type=radio]):not([type=range]):focus,textarea:fo
    padding, 24px image radius, pills for every button and tag.
    ─────────────────────────────────────────────────────────────────────────── */
 :root{--ink-60:rgba(27,6,36,.6);--frame:1200px;--gutter:40px;--section-gap:120px}
-:root[data-theme=night]{--ink-60:rgba(247,247,245,.66)}
+:root[data-theme=night]{--ink-60:rgba(241,237,232,.62)}
 @media(max-width:1023px){:root{--gutter:24px;--section-gap:96px}}
 @media(max-width:767px){:root{--gutter:16px;--section-gap:80px}}
 
@@ -1616,14 +1618,14 @@ input:not([type=checkbox]):not([type=radio]):not([type=range]):focus,textarea:fo
 .theme-toggle,.header .theme-toggle,.header-actions .theme-toggle{width:40px;height:40px;padding:9px;border:1px solid rgba(22,15,12,.14);border-radius:999px;background:transparent;color:var(--ink)}
 .theme-toggle svg{width:20px;height:20px;stroke-width:1.5}
 .trophy-pocket:hover,.theme-toggle:hover{border-color:rgba(22,15,12,.42);background:transparent}
-:root[data-theme=night] .trophy-pocket,:root[data-theme=night] .theme-toggle{border-color:rgba(247,247,245,.2);background:transparent;color:var(--ink)}
+:root[data-theme=night] .trophy-pocket,:root[data-theme=night] .theme-toggle{border-color:rgba(241,237,232,.2);background:transparent;color:var(--ink)}
 .game-dock{background:color-mix(in srgb,var(--paper) 88%,transparent);border:0;box-shadow:var(--ring);border-radius:999px}
 .game-dock button{border-radius:999px}
 
 /* Buttons */
 .button.purple:disabled,.button.dark:disabled{opacity:.36}
-:root[data-theme=night] .button.purple,:root[data-theme=night] .button.dark,:root[data-theme=night][data-accent] .button.purple{background:#f7f7f5;color:#160f0c}
-:root[data-theme=night] .button.purple:hover:not(:disabled),:root[data-theme=night] .button.dark:hover:not(:disabled),:root[data-theme=night][data-accent] .button.purple:hover:not(:disabled){background:rgba(247,247,245,.82)}
+:root[data-theme=night] .button.purple,:root[data-theme=night] .button.dark,:root[data-theme=night][data-accent] .button.purple{background:#f4f1ec;color:#201a22}
+:root[data-theme=night] .button.purple:hover:not(:disabled),:root[data-theme=night] .button.dark:hover:not(:disabled),:root[data-theme=night][data-accent] .button.purple:hover:not(:disabled){background:rgba(241,237,232,.82)}
 :root[data-theme=night] .button.outline{background:transparent}
 .button svg{width:18px;height:18px}
 
@@ -1704,7 +1706,7 @@ footer.app-footer:before{content:'';position:absolute;top:0;left:var(--gutter);r
 .course-hero{border:0;box-shadow:none}
 .course-progress-track{height:6px;background:var(--card);box-shadow:var(--ring);border-radius:999px}
 .course-progress-track span{background:var(--espresso);border-radius:999px}
-:root[data-theme=night] .course-progress-track span{background:#f7f7f5}
+:root[data-theme=night] .course-progress-track span{background:#f4f1ec}
 .course-progress>div:first-child span{font-family:var(--mono);font-weight:400;letter-spacing:.02em;color:var(--stone)}
 .course-badge{display:inline-flex;align-items:center;gap:6px}
 .course-badge svg,.module-symbol svg,.quiz-invitation-icon svg,.quiz-mixed-symbol svg,.quiz-hub-progress svg,.shop-item-icon svg,.bag-inventory svg,.bag-empty svg,.guide-launcher svg,.guide-panel-header svg{width:20px;height:20px}
@@ -1742,10 +1744,10 @@ footer.app-footer:before{content:'';position:absolute;top:0;left:var(--gutter);r
 .quest-board .lesson-circle,.quest-board .is-complete .lesson-circle,:root[data-theme=night] .quest-board .is-complete .lesson-circle{background:var(--bone);border-color:var(--paper);color:var(--ink)}
 .quest-board .is-upcoming .lesson-circle,:root[data-theme=night] .quest-board .is-upcoming .lesson-circle{background:var(--card);box-shadow:var(--ring);color:var(--stone);opacity:1}
 :root:not([data-trail=gold]):not([data-trail=aurora]) .quest-board .is-next .lesson-circle,:root[data-trail=aurora] .is-next .lesson-circle{background:var(--espresso);color:#fff}
-:root[data-theme=night]:not([data-trail=gold]):not([data-trail=aurora]) .quest-board .is-next .lesson-circle{background:#f7f7f5;color:#160f0c}
+:root[data-theme=night]:not([data-trail=gold]):not([data-trail=aurora]) .quest-board .is-next .lesson-circle{background:#f4f1ec;color:#201a22}
 .shop-visit,.button.shop-visit{background:transparent;color:var(--ink);border:1px solid rgba(22,15,12,.14);font-size:16px}
 .shop-visit:hover:not(:disabled){background:transparent;border-color:rgba(22,15,12,.42)}
-:root[data-theme=night] .shop-visit{border-color:rgba(247,247,245,.2)}
+:root[data-theme=night] .shop-visit{border-color:rgba(241,237,232,.2)}
 .shop-categories{background:var(--bone);border:0;border-radius:999px}
 .shop-close{background:transparent;border:1px solid rgba(22,15,12,.14);border-radius:999px}
 .lifetime-progress{background:var(--card)}
@@ -1843,7 +1845,7 @@ footer.app-footer:before{content:'';position:absolute;top:0;left:var(--gutter);r
 /* Toast: Espresso pill; achievements get a small signal dot instead of a sparkle glyph */
 #toast{border:0;padding:14px 22px;line-height:1.4;text-align:center}
 #toast.is-achievement:before{content:'';display:inline-block;width:6px;height:6px;margin:0 10px 1px 0;border-radius:50%;background:var(--signal);vertical-align:middle}
-:root[data-theme=night] #toast{background:#f7f7f5;color:#160f0c}
+:root[data-theme=night] #toast{background:#f4f1ec;color:#201a22}
 @media(max-width:767px){#toast{font-size:14px;border-radius:16px;width:max-content;max-width:calc(100% - 32px)}}
 
 /* Quiz choices stay legible once answered */
@@ -1851,24 +1853,24 @@ footer.app-footer:before{content:'';position:absolute;top:0;left:var(--gutter);r
 .quiz-choice:disabled:not(.correct):not(.wrong){color:var(--ink-60)}
 .quiz-choice.wrong{opacity:1;color:var(--ink-60)}
 .quiz-choice.correct,.quiz-choice.correct:hover{color:var(--ink);border-color:var(--espresso)}
-:root[data-theme=night] .quiz-choice.correct{border-color:#f7f7f5}
+:root[data-theme=night] .quiz-choice.correct{border-color:#f4f1ec}
 .quiz-choice.correct:after,.quiz-choice.wrong:after{font-size:16px;color:var(--ink)}
 
 /* Night: keep the same hierarchy as day (ink, 60% ink, stone) */
-:root[data-theme=night] .lesson-copy p{color:rgba(247,247,245,.84)}
+:root[data-theme=night] .lesson-copy p{color:rgba(241,237,232,.84)}
 :root[data-theme=night] .play-navigation button{color:var(--ink-60)}
 :root[data-theme=night] .play-navigation button[aria-current=page]{color:var(--ink)}
 .rewards-shop-button{background:var(--espresso);color:#fff}
-:root[data-theme=night] .rewards-shop-button{background:#f7f7f5;color:#160f0c}
-:root[data-theme=night] .rewards-shop-button:hover{background:rgba(247,247,245,.82)}
+:root[data-theme=night] .rewards-shop-button{background:#f4f1ec;color:#201a22}
+:root[data-theme=night] .rewards-shop-button:hover{background:rgba(241,237,232,.82)}
 :root[data-theme=night] .app-home .steps-grid article{background:var(--card);border:0;box-shadow:var(--ring)}
 :root[data-theme=night] .app-home .course-teaser{background:var(--bone)}
 :root[data-theme=night] .header-note{color:var(--ink-60)}
-:root[data-theme=night] .app-art-chip{background:rgba(26,24,22,.62);color:#f7f7f5}
-:root[data-theme=night] .app-art-dot{background:#f7f7f5}
-:root[data-theme=night] .question-dot{background:var(--paper);border-color:rgba(247,247,245,.28)}
-:root[data-theme=night] .question-dot.current{border-color:#f7f7f5}
-:root[data-theme=night] .question-dot.answered{background:#f7f7f5;border-color:#f7f7f5}
+:root[data-theme=night] .app-art-chip{background:rgba(14,11,13,.55);color:#f4f1ec}
+:root[data-theme=night] .app-art-dot{background:#f4f1ec}
+:root[data-theme=night] .question-dot{background:var(--paper);border-color:rgba(241,237,232,.28)}
+:root[data-theme=night] .question-dot.current{border-color:#f4f1ec}
+:root[data-theme=night] .question-dot.answered{background:#f4f1ec;border-color:#f4f1ec}
 .app-home .value-strip,.app-home .course-teaser{max-width:none;margin-left:max(var(--gutter),calc((100% - var(--frame)) / 2 + var(--gutter)));margin-right:max(var(--gutter),calc((100% - var(--frame)) / 2 + var(--gutter)))}
 @media(max-width:960px){
   .fairy-corner-0 .fairy-guide,.fairy-corner-1 .fairy-guide,.fairy-corner-2 .fairy-guide,.fairy-corner-3 .fairy-guide,.fairy-corner-4 .fairy-guide{top:-26px;right:16px;bottom:auto;left:auto;width:52px;height:52px}
@@ -1891,16 +1893,16 @@ footer.app-footer:before{content:'';position:absolute;top:0;left:var(--gutter);r
 /* "Let's go" uses the one filled colour. */
 .node-next-label{background:var(--espresso);color:#fff}
 .node-next-label:after{border-color:var(--espresso) transparent transparent}
-:root[data-theme=night] .node-next-label{background:#f7f7f5;color:#160f0c}
-:root[data-theme=night] .node-next-label:after{border-color:#f7f7f5 transparent transparent}
+:root[data-theme=night] .node-next-label{background:#f4f1ec;color:#201a22}
+:root[data-theme=night] .node-next-label:after{border-color:#f4f1ec transparent transparent}
 /* Guide launcher shows its label from tablet up (an earlier rule zeroed every span inside it). */
 @media(min-width:768px){.guide-launcher .guide-launcher-label{display:inline;font-size:14px;line-height:1}}
 /* Quiz: answer letters line up with the first line of text; missed questions read lighter than earned points. */
 .quiz-choice{align-items:baseline}
 .quiz-choice>span{line-height:inherit;flex:0 0 auto}
 .quiz-dot.missed{background:var(--stone);opacity:.45}
-:root[data-theme=night] .quiz-dot.right{background:#f7f7f5}
-:root[data-theme=night] .quiz-dot.missed{background:#f7f7f5;opacity:.3}
+:root[data-theme=night] .quiz-dot.right{background:#f4f1ec}
+:root[data-theme=night] .quiz-dot.missed{background:#f4f1ec;opacity:.3}
 .auth-panel input:disabled{opacity:.6;cursor:not-allowed}
 /* The last row of trail captions can wrap to three lines; keep it clear of the finish line. */
 @media(min-width:768px){.quest-board .journey-map{margin-bottom:40px}}

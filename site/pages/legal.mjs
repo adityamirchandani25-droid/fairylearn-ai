@@ -2,7 +2,7 @@
 // this repository actually does (server.mjs, public/auth.mjs, public/app.mjs, ai-learning.mjs,
 // supabase/schema.sql). Update it whenever data handling changes.
 import { tag, labelMono, button, icon } from '../lib/components.mjs';
-import { lessonImage, picture, escapeHtml as e } from '../lib/site.mjs';
+import { images, picture, escapeHtml as e } from '../lib/site.mjs';
 
 export const UPDATED = 'Last updated October 28, 2026';
 
@@ -84,7 +84,7 @@ const notFound = {
   path: '/404', file: '404.html', bodyClass: 'page-404', title: 'Page not found',
   description: 'This page could not be found.',
   body: `<section class="nf"><div class="container nf-inner">
-  <div class="nf-art" data-reveal>${picture(lessonImage.tools, { loading: 'eager', alt: '' })}</div>
+  <div class="nf-art" data-reveal>${picture(images.footer, { loading: 'eager', alt: '' })}</div>
   <p class="nf-code" data-reveal data-reveal-delay="0.05">${labelMono('404', true)}</p>
   <h1 class="t-heading-lg" data-reveal data-reveal-delay="0.1">This path wandered off.</h1>
   <p class="t-lead" data-reveal data-reveal-delay="0.15">The page you were looking for isn’t here. Let’s get you back on a path that goes somewhere.</p>

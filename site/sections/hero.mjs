@@ -1,6 +1,6 @@
-// hero.mjs — the landing hero: a full-bleed watercolor painting that fades into the canvas,
+// hero.mjs — the landing hero: a full-bleed photograph that fades into the canvas,
 // with the announcement pill, display headline, subtext and the hero action stacked at the
-// bottom (measured from the live reference: 855px tall at 1440, painting 804px).
+// bottom (measured from the live reference: 855px tall at 1440, image 804px).
 import { pillGlass, button } from '../lib/components.mjs';
 import { images, escapeHtml } from '../lib/site.mjs';
 

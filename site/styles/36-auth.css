@@ -1,4 +1,4 @@
-/* 36-auth.css — /login and /signup: a watercolor panel beside a calm, centered form.
+/* 36-auth.css — /login and /signup: a photograph panel beside a calm, centered form.
    The panel starts below the fixed nav so the nav never sits on top of the art. */
 
 .page-auth .auth { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); min-height: 100vh; min-height: 100svh; }
@@ -33,7 +33,7 @@
 .page-auth .auth-pass { position: relative; }
 .page-auth .auth-pass .input { padding-right: 76px; }
 .page-auth .auth-reveal { position: absolute; top: 8px; right: 8px; height: 32px; min-width: 56px; padding: 0 12px; border-radius: var(--radius-buttons); font-size: 14px; line-height: 21px; color: var(--color-graphite); transition: background-color var(--dur-fast) linear, color var(--dur-fast) linear; }
-.page-auth .auth-reveal:hover { background: rgba(22, 15, 12, 0.06); color: var(--color-aubergine-ink); }
+.page-auth .auth-reveal:hover { background: rgba(241, 237, 232, 0.06); color: var(--color-aubergine-ink); }
 .page-auth .auth-reveal:disabled { pointer-events: none; }
 .page-auth .auth-pass .input::-ms-reveal { display: none; }
 

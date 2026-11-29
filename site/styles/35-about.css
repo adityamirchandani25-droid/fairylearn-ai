@@ -1,6 +1,6 @@
 /* 35-about.css — /about. Every selector is scoped to .page-about. */
 
-/* Why we built it: wide watercolor, then heading left and copy right. */
+/* Why we built it: wide photograph, then heading left and copy right. */
 .page-about .ab-image { aspect-ratio: 16 / 7; }
 .page-about .ab-image img { object-position: center 62%; }
 /* The art's pale foot meets the linen canvas, so a hairline inset keeps the frame's edge. */
@@ -39,7 +39,7 @@
 .page-about .ab-stats-row li { display: grid; gap: 16px; padding: 40px 20px; }
 .page-about .ab-stats-row li:first-child { padding-left: 0; }
 .page-about .ab-stats-row li + li { border-left: 1px solid var(--color-hairline); }
-.page-about .ab-stat { font-size: var(--text-stat); line-height: var(--leading-stat); letter-spacing: var(--tracking-stat); font-weight: var(--font-weight-medium); color: #000; }
+.page-about .ab-stat { font-size: var(--text-stat); line-height: var(--leading-stat); letter-spacing: var(--tracking-stat); font-weight: var(--font-weight-medium); color: var(--color-aubergine-ink); }
 .page-about .ab-stat-label { font-size: 18px; line-height: 21.6px; letter-spacing: -0.01em; color: var(--color-aubergine-ink); }
 
 /* Closing CTA band */

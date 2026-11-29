@@ -1,7 +1,8 @@
 // lessons.mjs — /lessons: the three free essentials, the AI guide, and what comes next.
 import { pathLessons } from '../../public/path-lessons.mjs';
 import { button, explore, tag, labelMono, icon } from '../lib/components.mjs';
-import { freeLessons, lessonImage, picture, levelBlurbs, SITE, escapeHtml as e } from '../lib/site.mjs';
+import { freeLessons, levelBlurbs, SITE, escapeHtml as e } from '../lib/site.mjs';
+import { cover } from '../lib/covers.mjs';
 
 // "AI FUNDAMENTALS" → "AI fundamentals"
 export const sentenceCase = text => text.toLowerCase().replace(/^./, c => c.toUpperCase()).replace(/\bai\b/gi, 'AI');
@@ -10,7 +11,7 @@ function lessonCard(lesson, i) {
   const featured = i === 0;
   return `<article class="lessons-card${featured ? ' is-featured' : ''}" data-reveal data-reveal-delay="${(i * 0.08).toFixed(2)}">
   <a class="lessons-card-link" href="${lesson.url}" aria-label="${e(lesson.title)}, lesson ${lesson.number}">
-    <div class="lessons-card-media">${picture(lessonImage[lesson.id], { sizes: featured ? '(min-width: 1024px) 640px, 100vw' : '(min-width: 768px) 50vw, 100vw' })}<span class="lessons-card-cat">${e(sentenceCase(lesson.category))}</span></div>
+    <div class="lessons-card-media">${cover(lesson.id, { decorative: true })}<span class="lessons-card-cat">${e(sentenceCase(lesson.category))}</span></div>
     <div class="lessons-card-body">
       <span class="lessons-card-num">Lesson ${lesson.number}</span>
       <h2 class="lessons-card-title">${e(lesson.title)}</h2>

@@ -13,11 +13,11 @@
 .mv { container-type: inline-size; aspect-ratio: 1; }
 .mv-stage { position: absolute; inset: 0; font-size: calc(100cqw / 31); -webkit-mask-image: linear-gradient(180deg, transparent 0, #000 7%, #000 93%, transparent 100%); mask-image: linear-gradient(180deg, transparent 0, #000 7%, #000 93%, transparent 100%); }
 .mv-arrow, .mv-trail { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; }
-.mv-arrow path { vector-effect: non-scaling-stroke; fill: none; stroke: rgba(22, 15, 12, 0.32); stroke-width: 1; stroke-linecap: round; stroke-linejoin: round; }
+.mv-arrow path { vector-effect: non-scaling-stroke; fill: none; stroke: rgba(241, 237, 232, 0.32); stroke-width: 1; stroke-linecap: round; stroke-linejoin: round; }
 
 .mv-card { position: absolute; background: var(--color-paper-white); border-radius: max(10px, 0.875em); box-shadow: var(--shadow-subtle); padding: 0.875em 1em; color: var(--color-aubergine-ink); font-size: 1em; transition: opacity var(--dur) var(--ease-out), scale var(--dur) var(--ease-out), background-color var(--dur) linear; }
 /* The open accordion item decides which fragment is in focus; the rest recede. */
-.js .mv .mv-card[data-feature-step]:not(.is-active) { opacity: 0.5; scale: 0.97; background: rgba(255, 255, 255, 0.72); }
+.js .mv .mv-card[data-feature-step]:not(.is-active) { opacity: 0.5; scale: 0.97; background: var(--color-paper-white); }
 .js .mv svg [data-feature-step] { transition: opacity var(--dur) var(--ease-out); }
 .js .mv svg [data-feature-step]:not(.is-active) { opacity: 0; }
 
@@ -56,7 +56,7 @@
 .mv-steps { display: flex; align-items: flex-end; gap: 0.3125em; align-self: end; }
 .mv-steps li { display: grid; justify-items: center; gap: 0.25em; }
 .mv-steps i { display: block; width: 1.5em; height: var(--h); border-radius: 999px; background: var(--color-bone); }
-.mv-steps .is-past i { background: rgba(22, 15, 12, 0.35); }
+.mv-steps .is-past i { background: rgba(241, 237, 232, 0.35); }
 .mv-steps .is-current i { background: var(--color-espresso); }
 .mv-steps span { font-size: 0.5625em; line-height: 1; color: var(--color-stone); letter-spacing: 0.01em; }
 .mv-steps .is-current span { color: var(--color-aubergine-ink); }
@@ -69,12 +69,12 @@
 
 /* ───────── Module 2 · Learn ───────── */
 .mv-trail path { fill: none; stroke-linecap: round; }
-.mv-trail-done { stroke: rgba(22, 15, 12, 0.55); stroke-width: 1.5; }
-.mv-trail-next { stroke: rgba(22, 15, 12, 0.3); stroke-width: 1.5; stroke-dasharray: 2 6; }
-.mv-trail-new { stroke: rgba(22, 15, 12, 0.3); stroke-width: 1.5; stroke-dasharray: 2 6; }
-.mv-stop circle { fill: var(--color-paper-white); stroke: rgba(22, 15, 12, 0.3); stroke-width: 1; }
+.mv-trail-done { stroke: rgba(241, 237, 232, 0.55); stroke-width: 1.5; }
+.mv-trail-next { stroke: rgba(241, 237, 232, 0.3); stroke-width: 1.5; stroke-dasharray: 2 6; }
+.mv-trail-new { stroke: rgba(241, 237, 232, 0.3); stroke-width: 1.5; stroke-dasharray: 2 6; }
+.mv-stop circle { fill: var(--color-paper-white); stroke: rgba(241, 237, 232, 0.3); stroke-width: 1; }
 .mv-stop.is-done circle { fill: var(--color-espresso); stroke: none; }
-.mv-stop.is-done path { fill: none; stroke: #fff; stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round; }
+.mv-stop.is-done path { fill: none; stroke: var(--color-paper-white); stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round; }
 .mv-stop.is-current > circle:first-child { fill: var(--color-paper-white); stroke: var(--color-espresso); stroke-width: 1.5; }
 .mv-stop.is-current .mv-pulse { fill: none; stroke: var(--color-espresso); stroke-width: 1; transform-box: fill-box; transform-origin: center; animation: mv-pulse 2.4s var(--ease-out) 3 both; }
 .mv-stop.is-new circle { stroke-dasharray: 2 3; }
@@ -95,21 +95,21 @@
 .mv-wide { position: absolute; inset: 0; font-size: calc(100cqw / 70); display: flex; align-items: center; justify-content: center; gap: 0.5em; padding: 2.5em 3em; }
 .mv-wide .mv-card, .mv-wide .mv-chat { position: relative; }
 .mv-link { width: 4em; height: 1em; flex: none; overflow: visible; }
-.mv-link path { fill: none; stroke: rgba(22, 15, 12, 0.32); stroke-width: 1; stroke-linecap: round; stroke-linejoin: round; vector-effect: non-scaling-stroke; }
+.mv-link path { fill: none; stroke: rgba(241, 237, 232, 0.32); stroke-width: 1; stroke-linecap: round; stroke-linejoin: round; vector-effect: non-scaling-stroke; }
 .mv-quiz { width: 23em; }
 .mv-quiz .mv-q-title { font-size: 1.0625em; }
 .mv-hint { display: inline-flex; align-items: center; gap: 0.3em; height: 1.85em; padding: 0 0.7em 0 0.55em; border-radius: 999px; background: var(--color-linen); box-shadow: var(--shadow-subtle); color: var(--color-charcoal); font-size: 0.9em; transition: background-color var(--dur) linear, color var(--dur) linear; }
 .mv-hint .icon { width: 1.15em; height: 1.15em; }
-.js .mv .mv-hint.is-active { background: var(--color-espresso); color: #fff; box-shadow: none; }
+.js .mv .mv-hint.is-active { background: var(--color-espresso); color: var(--color-paper-white); box-shadow: none; }
 .mv-chat { width: 20em; display: grid; gap: 0.5em; transition: opacity var(--dur) var(--ease-out), scale var(--dur) var(--ease-out); }
 .js .mv .mv-chat[data-feature-step]:not(.is-active) { opacity: 0.5; scale: 0.97; }
 .mv-bubble { padding: 0.625em 0.875em; border-radius: 1em; font-size: 0.875em; line-height: 1.4; letter-spacing: -0.01em; max-width: 92%; }
-.mv-bubble.is-learner { justify-self: end; background: var(--color-espresso); color: #fff; border-bottom-right-radius: 0.3em; }
+.mv-bubble.is-learner { justify-self: end; background: var(--color-espresso); color: var(--color-paper-white); border-bottom-right-radius: 0.3em; }
 .mv-bubble.is-guide { justify-self: start; background: var(--color-paper-white); box-shadow: var(--shadow-subtle); color: var(--color-aubergine-ink); border-bottom-left-radius: 0.3em; }
 .mv-guide-name { display: inline-flex; align-items: center; gap: 0.35em; font-size: 0.857em; color: var(--color-stone); margin-bottom: 0.3em; }
 .mv-guide-name .icon { width: 1.1em; height: 1.1em; }
-.mv-bubble.is-typing { display: inline-flex; gap: 0.25em; padding: 0.75em 0.875em; background: rgba(22, 15, 12, 0.08); color: inherit; }
-.mv-bubble.is-typing i { width: 0.4em; height: 0.4em; border-radius: 50%; background: rgba(22, 15, 12, 0.45); animation: mv-typing 1.2s ease-in-out infinite; }
+.mv-bubble.is-typing { display: inline-flex; gap: 0.25em; padding: 0.75em 0.875em; background: rgba(241, 237, 232, 0.08); color: inherit; }
+.mv-bubble.is-typing i { width: 0.4em; height: 0.4em; border-radius: 50%; background: rgba(241, 237, 232, 0.45); animation: mv-typing 1.2s ease-in-out infinite; }
 .mv-bubble.is-typing i:nth-child(2) { animation-delay: 0.15s; }
 .mv-bubble.is-typing i:nth-child(3) { animation-delay: 0.3s; }
 @keyframes mv-typing { 0%, 60%, 100% { opacity: 0.35; translate: 0 0; } 30% { opacity: 1; translate: 0 -0.15em; } }

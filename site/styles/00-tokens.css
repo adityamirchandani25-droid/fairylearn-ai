@@ -27,35 +27,37 @@
 }
 
 :root {
-  /* Colors — Refero names */
-  --color-aubergine-ink: #1b0624;   /* text, headings */
-  --color-espresso: #160f0c;        /* the only filled button color */
-  --color-onyx: #0d0d0d;
-  --color-smoke: #1a1816;
-  --color-charcoal: #292421;
-  --color-graphite: #444444;
-  --color-warm-ash: #766a7c;
-  --color-stone: #898683;
-  --color-bone: #edece7;            /* panels */
-  --color-mist: #eeeeee;            /* input fill */
-  --color-linen: #f7f7f5;           /* canvas */
-  --color-paper-white: #ffffff;     /* cards */
+  color-scheme: dark;
+  /* Night palette: the Refero system inverted. Names keep their roles, not their old values:
+     linen is still the canvas, paper-white still the card, espresso still the one filled
+     button colour, aubergine-ink still the text. */
+  --color-aubergine-ink: #f1ede8;   /* text, headings */
+  --color-espresso: #f4f1ec;        /* the only filled button colour */
+  --color-onyx: #f7f5f1;
+  --color-smoke: #ebe7e1;
+  --color-charcoal: #e4dfd8;
+  --color-graphite: #c4beb7;
+  --color-warm-ash: #a59bab;
+  --color-stone: #9a958f;
+  --color-bone: #171319;            /* panels */
+  --color-mist: #120e13;            /* input fill */
+  --color-linen: #0e0b0d;           /* canvas */
+  --color-paper-white: #201a22;     /* cards */
 
-  /* Measured on the live site */
-  --color-ink-60: rgba(27, 6, 36, 0.6);       /* secondary copy under titles */
-  --color-espresso-80: rgba(22, 15, 12, 0.8); /* filled button hover */
-  --color-hero-ink: #222221;                  /* hero h1 */
-  --color-tagline: #17100d;                   /* tag pill text */
-  --color-meta: #4d4846;                      /* "3 min read" meta */
-  --color-hairline: rgba(27, 6, 36, 0.1);
-  --color-hairline-strong: rgba(22, 15, 12, 0.14);
-  --color-glass-dark: rgba(27, 6, 36, 0.6);   /* announcement pill */
-  --color-glass-dark-hover: rgba(26, 6, 35, 0.4);
+  --color-ink-60: rgba(241, 237, 232, 0.62);  /* secondary copy under titles */
+  --color-espresso-80: rgba(244, 241, 236, 0.84); /* filled button hover */
+  --color-hero-ink: #f7f5f1;                  /* hero h1 */
+  --color-tagline: #f1ede8;                   /* tag pill text */
+  --color-meta: #b5afa8;                      /* "3 min read" meta */
+  --color-hairline: rgba(241, 237, 232, 0.1);
+  --color-hairline-strong: rgba(241, 237, 232, 0.18);
+  --color-glass-dark: rgba(14, 11, 13, 0.5);  /* announcement pill over imagery */
+  --color-glass-dark-hover: rgba(14, 11, 13, 0.32);
   --color-glass-light: rgba(255, 255, 255, 0.1);
-  --color-menu: rgba(38, 33, 31, 0.72);       /* nav dropdown glass */
+  --color-menu: rgba(32, 27, 34, 0.86);       /* nav dropdown glass */
   /* Functional state only (status dots, tiny mono labels). Never a fill, never a button. */
   --color-signal: #9ee35d;
-  --color-signal-ink: #3f7a16;
+  --color-signal-ink: #9ee35d;
 
   /* Type */
   --font-sans: 'Inter Var', 'Inter', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
@@ -102,7 +104,7 @@
   --radius-badges: 999px;
 
   /* Elevation: the only shadow in the system */
-  --shadow-subtle: rgba(0, 0, 0, 0.05) 0px 0px 0px 1px inset;
+  --shadow-subtle: rgba(255, 255, 255, 0.06) 0px 0px 0px 1px inset;
 
   /* Motion — framer-like springs approximated with cubic-beziers */
   --ease-out: cubic-bezier(0.22, 1, 0.36, 1);

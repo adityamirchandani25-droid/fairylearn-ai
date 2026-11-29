@@ -1,9 +1,9 @@
 /* 13-sky.css — full-bleed sky band. Reference: 740px tall at 1440, image cover, centered
    glass chip → 44px white heading → 20px white copy → white pill. */
-.sky { position: relative; height: 740px; display: grid; place-items: center; overflow: hidden; isolation: isolate; background: #9aa1c8 linear-gradient(180deg, #8c94c0 0%, #a6abd0 55%, #c2bfd9 100%); color: #fff; text-align: center; }
+.sky { position: relative; height: 740px; display: grid; place-items: center; overflow: hidden; isolation: isolate; background: #0f0d16 linear-gradient(180deg, #120f1a 0%, #17131f 55%, #1b1622 100%); color: #fff; text-align: center; }
 .sky-art { position: absolute; inset: -60px 0; z-index: -1; will-change: transform; }
 .sky-img { width: 100%; height: 100%; object-fit: cover; object-position: center; color: transparent; }
-.sky-art::after { content: ''; position: absolute; inset: 0; background: radial-gradient(60% 55% at 50% 50%, rgba(27, 6, 36, 0.34) 0%, rgba(27, 6, 36, 0.2) 55%, rgba(27, 6, 36, 0.04) 100%); pointer-events: none; }
+.sky-art::after { content: ''; position: absolute; inset: 0; background: radial-gradient(60% 55% at 50% 50%, rgba(241, 237, 232, 0.34) 0%, rgba(241, 237, 232, 0.2) 55%, rgba(241, 237, 232, 0.04) 100%); pointer-events: none; }
 .sky-inner { display: flex; flex-direction: column; align-items: center; padding-inline: var(--gutter); max-width: 800px; }
 .sky-title { margin-top: 24px; font-size: var(--text-heading-lg); line-height: var(--leading-heading-lg); letter-spacing: var(--tracking-heading-lg); color: #fff; text-wrap: balance; }
 .sky-text { margin-top: 12px; max-width: 680px; font-size: 20px; line-height: 28px; letter-spacing: -0.02em; color: #fff; text-wrap: pretty; }
