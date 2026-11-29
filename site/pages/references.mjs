@@ -36,8 +36,8 @@ export default () => legalPage({
     ]) + p('Both are served from this site, so no font requests go to other companies.') },
     { title: 'Images and icons', body: ul([
       '<strong>Logo:</strong> supplied by the project team.',
-      '<strong>Watercolor illustrations:</strong> generated for this project with Google’s Gemini image model (Nano Banana Pro), all from one fixed style prompt kept in the project’s image script.',
-      '<strong>Icons and interface graphics:</strong> drawn in SVG and CSS for this project.'
+      '<strong>Photographs:</strong> the hero, night-sky and footer images are AI-generated for this project with Google’s Gemini image model (Nano Banana Pro), from one fixed photographic style prompt kept in the project’s image script. They show no real places or people.',
+      '<strong>Lesson covers, icons and interface graphics:</strong> drawn in HTML, SVG and CSS for this project.'
     ]) },
     { title: 'Generative AI disclosure', body: p('OpenAI Codex assisted with planning, writing and revising code and learning text for this site. Anthropic’s Claude assisted with the site redesign, including the code and wording of these pages and the image prompts.') + p('When a signed-in learner asks for a personal lesson, GPT writes it from their learning profile, and the site labels that lesson as made with AI.') + p('The team must review the final work, verify factual claims and rights to assets, and describe its actual AI use in the official Resources and AI Reflection form.') }
   ]

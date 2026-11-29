@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>How does AI learn? — Fairylearn AI</title>
 <meta name="description" content="Meet models, training data, and the difference between learning patterns and knowing facts. A free 5 min Fairylearn lesson with a 5-question quiz.">
-<meta name="theme-color" content="#f7f7f5">
+<meta name="theme-color" content="#0e0b0d">
 <link rel="canonical" href="https://fairylearn-ai.vercel.app/lessons/how-does-ai-learn">
 <meta property="og:title" content="How does AI learn? — Fairylearn AI">
 <meta property="og:description" content="Meet models, training data, and the difference between learning patterns and knowing facts. A free 5 min Fairylearn lesson with a 5-question quiz.">
@@ -55,7 +55,19 @@
   </header>
 
   <div class="container">
-    <figure class="lesson-figure media" data-reveal><img class="" src="/assets/img/lesson-foundations.webp" width="1440" height="1080" alt="Watercolor illustration of seeds laid in a gentle spiral on a small sage field, with two sprouts coming up." loading="eager" decoding="async" sizes="(min-width: 1200px) 1120px, 100vw" fetchpriority="high"></figure>
+    <figure class="lesson-figure media" data-reveal><div class="cover cover-foundations" role="img" aria-label="Labeled plant examples teach a model a pattern; it guesses a new photo is probably a fern, 87% sure, with the reminder that sounding sure is not the same as being right."><div class="cv-stage" aria-hidden="true"><div class="cv-examples">
+    <span class="cv-mono">Labeled examples</span>
+    <ul class="cv-grid"><li><svg class="cv-glyph" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 21V4"/><path d="M12 7 8.5 5M12 7l3.5-2M12 11 7.5 9M12 11l4.5-2M12 15l-4.5-2M12 15l4.5-2M12 19l-3.5-2M12 19l3.5-2"/></svg><span>fern</span></li><li><svg class="cv-glyph" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 21v-6"/><path d="m12 15-6 1 2-3-4-3 3-1-1-4 4 2 2-4 2 4 4-2-1 4 3 1-4 3 2 3z"/></svg><span>maple</span></li><li><svg class="cv-glyph" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 21V4"/><path d="M12 7 8.5 5M12 7l3.5-2M12 11 7.5 9M12 11l4.5-2M12 15l-4.5-2M12 15l4.5-2M12 19l-3.5-2M12 19l3.5-2"/></svg><span>fern</span></li><li><svg class="cv-glyph" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 21v-4"/><path d="M12 17c-3 0-5-2-4-4-2-1-1-4 1-4-1-2 1-4 3-3 0-2 4-2 4 0 2-1 4 1 3 3 2 0 3 3 1 4 1 2-1 4-4 4z"/></svg><span>oak</span></li><li><svg class="cv-glyph" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 21v-6"/><path d="m12 15-6 1 2-3-4-3 3-1-1-4 4 2 2-4 2 4 4-2-1 4 3 1-4 3 2 3z"/></svg><span>maple</span></li><li><svg class="cv-glyph" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 21V4"/><path d="M12 7 8.5 5M12 7l3.5-2M12 11 7.5 9M12 11l4.5-2M12 15l-4.5-2M12 15l4.5-2M12 19l-3.5-2M12 19l3.5-2"/></svg><span>fern</span></li><li><svg class="cv-glyph" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 21v-4"/><path d="M12 17c-3 0-5-2-4-4-2-1-1-4 1-4-1-2 1-4 3-3 0-2 4-2 4 0 2-1 4 1 3 3 2 0 3 3 1 4 1 2-1 4-4 4z"/></svg><span>oak</span></li><li><svg class="cv-glyph" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 21V4"/><path d="M12 7 8.5 5M12 7l3.5-2M12 11 7.5 9M12 11l4.5-2M12 15l-4.5-2M12 15l4.5-2M12 19l-3.5-2M12 19l3.5-2"/></svg><span>fern</span></li><li><svg class="cv-glyph" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 21v-6"/><path d="m12 15-6 1 2-3-4-3 3-1-1-4 4 2 2-4 2 4 4-2-1 4 3 1-4 3 2 3z"/></svg><span>maple</span></li></ul>
+  </div>
+  <div class="cv-model"><span class="cv-pill">Model learns<br>the pattern</span><svg class="cv-arrow" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 12h17M14.5 6.5 20 12l-5.5 5.5"/></svg></div>
+  <div class="cv-predict" data-cv-rise>
+    <div class="cv-card cv-guess">
+      <span class="cv-mono">New photo</span>
+      <div class="cv-guess-row"><span class="cv-photo"><svg class="cv-glyph" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 21V4"/><path d="M12 7 8.5 5M12 7l3.5-2M12 11 7.5 9M12 11l4.5-2M12 15l-4.5-2M12 15l4.5-2M12 19l-3.5-2M12 19l3.5-2"/></svg><b>?</b></span><span class="cv-guess-text">Probably<br><strong>a fern</strong></span></div>
+      <div class="cv-meter"><i style="--v:87%"></i></div><span class="cv-meter-num">87% sure</span>
+    </div>
+    <p class="cv-note">Sounding sure ≠ being right</p>
+  </div></div></div></figure>
   </div>
 
   <div class="container lesson-layout">

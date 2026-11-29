@@ -1,4 +1,4 @@
-// sky.mjs — the full-bleed watercolor sky band with a glass chip, white heading and a white pill.
+// sky.mjs — the full-bleed night-sky band with a glass chip, white heading and a white pill.
 import { chipGlass, button } from '../lib/components.mjs';
 import { picture, images } from '../lib/site.mjs';
 

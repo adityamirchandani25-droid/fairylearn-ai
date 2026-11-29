@@ -1,6 +1,7 @@
 // lesson.mjs — /lessons/<slug>: one calm, editorial reading page per free essential.
 import { button, explore, tag, labelMono, field, icon } from '../lib/components.mjs';
-import { freeLessons, lessonImage, picture, SITE, escapeHtml as e } from '../lib/site.mjs';
+import { freeLessons, SITE, escapeHtml as e } from '../lib/site.mjs';
+import { cover } from '../lib/covers.mjs';
 import { sentenceCase } from './lessons.mjs';
 
 const pad = n => String(n).padStart(2, '0');
@@ -57,7 +58,7 @@ function page(lesson, index) {
   </header>
 
   <div class="container">
-    <figure class="lesson-figure media" data-reveal>${picture(lessonImage[lesson.id], { loading: 'eager', fetchpriority: 'high', sizes: '(min-width: 1200px) 1120px, 100vw' })}</figure>
+    <figure class="lesson-figure media" data-reveal>${cover(lesson.id)}</figure>
   </div>
 
   <div class="container lesson-layout">

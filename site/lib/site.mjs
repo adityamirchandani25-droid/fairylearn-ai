@@ -59,17 +59,14 @@ export const footerColumns = [
 ];
 
 // Every image the site uses. Files live in public/assets/img and are produced by
-// scripts/generate-images.mjs (one locked style prompt). `alt` is the text screen readers hear.
+// scripts/generate-images.mjs (one locked photographic style prompt). `alt` is the text screen readers hear.
 export const images = {
-  heroWide: { src: '/assets/img/hero-16x9.webp', width: 2400, height: 1350, alt: 'A watercolor landscape at dawn: a pale path winds through sage meadows toward misty lavender hills under soft lavender clouds.' },
-  heroTall: { src: '/assets/img/hero-4x5.webp', width: 1080, height: 1350, alt: 'A watercolor landscape at dawn: a pale path winds through sage meadows toward misty lavender hills under soft lavender clouds.' },
-  sky: { src: '/assets/img/sky.webp', width: 2400, height: 1240, alt: 'Soft cream and peach watercolor clouds framing a deep lavender-blue sky.' },
-  footer: { src: '/assets/img/footer.webp', width: 2400, height: 1400, alt: 'A watercolor meadow at dusk with a lone tree, a small bench and lavender mountains under a dusky sky.' },
-  lessonFoundations: { src: '/assets/img/lesson-foundations.webp', width: 1440, height: 1080, alt: 'Watercolor illustration of seeds laid in a gentle spiral on a small sage field, with two sprouts coming up.' },
-  lessonTools: { src: '/assets/img/lesson-tools.webp', width: 1440, height: 1080, alt: 'Watercolor illustration of a glowing lantern beside a winding path through lavender and sage bushes.' },
-  lessonEthics: { src: '/assets/img/lesson-ethics.webp', width: 1440, height: 1080, alt: 'Watercolor illustration of two hands cupping a small sprouting plant in cream light.' }
+  heroWide: { src: '/assets/img/hero-16x9.webp', width: 2400, height: 1350, alt: 'A meadow at blue hour: a worn footpath runs through tall grass and wildflowers towards hazy hills, with a thin amber afterglow on the horizon and a few fireflies.' },
+  heroTall: { src: '/assets/img/hero-4x5.webp', width: 1080, height: 1350, alt: 'A worn footpath through tall grass and wildflowers at blue hour, leading towards hazy hills under a thin amber afterglow.' },
+  sky: { src: '/assets/img/sky.webp', width: 2400, height: 1240, alt: 'The Milky Way crossing a clear night sky full of faint stars, with wisps of high cloud at the edges.' },
+  footer: { src: '/assets/img/footer.webp', width: 2400, height: 1400, alt: 'A lone oak on a hill under a moonlit sky, a trodden path leading towards it through dewy grass.' }
 };
-export const lessonImage = { foundations: images.lessonFoundations, tools: images.lessonTools, ethics: images.lessonEthics };
+// Lessons have no photographs: their covers show each lesson's idea (site/lib/covers.mjs).
 
 export function picture(image, { className = '', loading = 'lazy', sizes = '100vw', fetchpriority, alt } = {}) {
   return `<img class="${className}" src="${image.src}" width="${image.width}" height="${image.height}" alt="${escapeHtml(alt ?? image.alt)}" loading="${loading}" decoding="async" sizes="${sizes}"${fetchpriority ? ` fetchpriority="${fetchpriority}"` : ''}>`;
