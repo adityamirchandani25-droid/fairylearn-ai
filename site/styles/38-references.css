@@ -15,3 +15,19 @@
   .page-references .legal-section .ref-item a { font-size: 16px; }
   .page-references .legal-section .ref-item p { font-size: 14px; }
 }
+
+/* Competition documents and the project log table. */
+.doc-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; margin-top: 20px; padding: 0; list-style: none; }
+.doc-card a { display: flex; flex-direction: column; gap: 8px; height: 100%; padding: 20px; border-radius: var(--radius-cards); background: var(--color-paper-white); box-shadow: var(--shadow-subtle); text-decoration: none; transition: transform 0.18s var(--ease-out), background 0.18s; }
+.doc-card a:hover { transform: translateY(-2px); background: var(--color-bone); }
+.doc-kind { align-self: flex-start; padding: 2px 8px; border-radius: 6px; background: var(--color-bone); font-family: var(--font-mono); font-size: 12px; color: var(--color-signal-ink); }
+.doc-title { font-size: 18px; line-height: 24px; letter-spacing: -0.01em; color: var(--color-aubergine-ink); }
+.doc-note { font-size: 14px; line-height: 20px; color: var(--color-stone); flex: 1; }
+.doc-open { font-size: 14px; color: var(--color-aubergine-ink); text-decoration: underline; text-underline-offset: 4px; }
+.log-wrap { overflow-x: auto; margin-top: 16px; border-radius: var(--radius-cards); box-shadow: var(--shadow-subtle); background: var(--color-paper-white); }
+.log-table { width: 100%; min-width: 560px; border-collapse: collapse; font-size: 15px; line-height: 22px; }
+.log-table th, .log-table td { padding: 12px 16px; text-align: left; vertical-align: top; border-bottom: 1px solid var(--color-hairline); }
+.log-table th { font-family: var(--font-mono); font-size: 12px; font-weight: 400; text-transform: uppercase; letter-spacing: 0.02em; color: var(--color-stone); }
+.log-table td:first-child, .log-table td:nth-child(2) { white-space: nowrap; color: var(--color-stone); }
+.log-table tr:last-child td { border-bottom: 0; }
+@media (max-width: 767px) { .doc-grid { grid-template-columns: 1fr; } }

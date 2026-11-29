@@ -110,7 +110,11 @@ export default function modules() {
     { icon: 'trophy', title: 'Trophies for little wins', text: 'Finish a lesson for +1, score 80% or more for +3.' },
     { icon: 'message', title: 'A guide nearby', text: 'Ask in your own words. It explains things another way.' }
   ];
-  return `<div class="modules" id="product">
+  return `<div class="modules" id="product" data-tour>
+<div class="tour-head" data-reveal>
+  <h2 class="t-heading-lg" id="tour-title">How Fairylearn works</h2>
+  <div class="tour-tabs" role="group" aria-labelledby="tour-title">${['Find your path', 'Learn', 'Practice'].map((label, i) => `<button class="tour-tab" type="button" data-tour-tab aria-pressed="${i === 0}"><span class="tour-tab-num" aria-hidden="true">0${i + 1}</span>${label}</button>`).join('')}</div>
+</div>
 ${module({
   id: 'mv-find', tagLabel: 'Find your path', title: 'Five small questions. One path that fits.',
   sub: 'Tell us what you know and how you like to learn. We’ll find your starting level.', href: '/paths',

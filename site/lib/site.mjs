@@ -40,9 +40,10 @@ export const nav = [
       { title: 'Open the app', text: 'Your path, guide and progress', href: '/app' }
     ] }
   ] },
-  { label: 'Resources', href: '/lessons', key: 'resources', art: 'shield', menu: [
+  { label: 'References', href: '/references', key: 'resources', art: 'shield', menu: [
     { items: [
-      { title: 'Sample lesson', text: freeLessons[0].title, href: freeLessons[0].url },
+      { title: 'Sources & TSA forms', text: 'Every source, credit and competition form', href: '/references' },
+      { title: 'Project log', text: 'How the site was built, week by week', href: '/project-log' },
       { title: 'Privacy', text: 'What we keep, and why', href: '/privacy' },
       { title: 'Terms', text: 'The simple rules', href: '/terms' }
     ] }
@@ -54,7 +55,7 @@ export const footerColumns = [
   { title: 'Levels', links: Object.keys(levelBlurbs).map(level => [level, `/paths#${level.toLowerCase()}`]) },
   { title: 'Free lessons', links: freeLessons.map(lesson => [lesson.title, lesson.url]) },
   { title: 'Account', links: [['Start free', '/signup'], ['Log in', '/login'], ['Open the app', '/app']] },
-  { title: 'Company', links: [['About', '/about'], ['Pricing', '/pricing'], ['Sources & credits', '/references']] },
+  { title: 'Company', links: [['About', '/about'], ['Pricing', '/pricing'], ['Sources & TSA forms', '/references'], ['Project log', '/project-log']] },
   { title: 'Legal', links: [['Privacy', '/privacy'], ['Terms', '/terms']] }
 ];
 

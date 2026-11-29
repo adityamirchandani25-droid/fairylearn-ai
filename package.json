@@ -5,6 +5,7 @@
   "type": "module",
   "scripts": {
     "dev": "node --watch --env-file-if-exists=.env --env-file-if-exists=.env.local server.mjs",
+    "dev:local": "node --env-file-if-exists=.env --env-file-if-exists=.env.local scripts/dev-local.mjs",
     "start": "node --env-file-if-exists=.env --env-file-if-exists=.env.local server.mjs",
     "test": "node --test",
     "build:site": "node site/build.mjs",
