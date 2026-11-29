@@ -5,7 +5,7 @@
 .stats-title { max-width: 640px; }
 .stats-row { display: flex; flex-wrap: wrap; gap: 0 64px; margin-top: 48px; }
 .stat { display: flex; flex-direction: column-reverse; justify-content: flex-end; }
-.stat-value { margin: 0; font-size: var(--text-stat); line-height: var(--leading-stat); letter-spacing: var(--tracking-stat); font-weight: var(--font-weight-medium); color: #000; font-variant-numeric: tabular-nums; font-feature-settings: 'tnum'; white-space: nowrap; }
+.stat-value { margin: 0; font-size: var(--text-stat); line-height: var(--leading-stat); letter-spacing: var(--tracking-stat); font-weight: var(--font-weight-medium); color: var(--color-aubergine-ink); font-variant-numeric: tabular-nums; font-feature-settings: 'tnum'; white-space: nowrap; }
 .stat-unit { letter-spacing: -0.05em; }
 .stat-label { margin-top: 16px; font-size: 18px; line-height: 21.6px; letter-spacing: -0.01em; color: var(--color-aubergine-ink); }
 .stats-rule { margin-top: 48px; }

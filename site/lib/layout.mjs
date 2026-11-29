@@ -66,7 +66,7 @@ export function document({ title, description, body, current = '', bodyClass = '
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>${e(fullTitle)}</title>
 <meta name="description" content="${e(description)}">
-<meta name="theme-color" content="#f7f7f5">
+<meta name="theme-color" content="#0e0b0d">
 <link rel="canonical" href="${SITE.url}${path}">
 <meta property="og:title" content="${e(fullTitle)}">
 <meta property="og:description" content="${e(description)}">

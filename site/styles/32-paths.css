@@ -7,9 +7,9 @@
 
 /* Sticky level switcher */
 .page-paths .paths-switch { position: sticky; top: calc(var(--nav-height) + 4px); z-index: 20; display: flex; justify-content: center; padding: 8px var(--gutter); pointer-events: none; }
-.page-paths .paths-switch-inner { pointer-events: auto; display: flex; gap: 2px; padding: 4px; border-radius: var(--radius-buttons); background: rgba(255, 255, 255, 0.82); box-shadow: var(--shadow-subtle); -webkit-backdrop-filter: blur(16px); backdrop-filter: blur(16px); }
+.page-paths .paths-switch-inner { pointer-events: auto; display: flex; gap: 2px; padding: 4px; border-radius: var(--radius-buttons); background: rgba(32, 26, 34, 0.82); box-shadow: var(--shadow-subtle); -webkit-backdrop-filter: blur(16px); backdrop-filter: blur(16px); }
 .page-paths .paths-switch a { display: inline-flex; align-items: center; height: 36px; padding: 6px 18px; border-radius: var(--radius-buttons); color: var(--color-charcoal); font-size: 16px; line-height: 24px; letter-spacing: -0.01em; transition: background-color var(--dur-fast) linear, color var(--dur-fast) linear; }
-.page-paths .paths-switch a:hover { background: rgba(22, 15, 12, 0.06); }
+.page-paths .paths-switch a:hover { background: rgba(241, 237, 232, 0.06); }
 .page-paths .paths-switch a[aria-current="true"] { background: var(--color-espresso); color: var(--color-paper-white); }
 
 /* Anchor offsets. html already reserves nav + 16px (01-base.css); these add room for the sticky
@@ -31,7 +31,7 @@
 .page-paths .paths-qcard-top { display: flex; align-items: center; justify-content: space-between; font-size: 12px; line-height: 16px; letter-spacing: 0.02em; color: var(--color-stone); }
 .page-paths .paths-qtitle { margin-top: 10px; font-size: 22px; line-height: 26.4px; letter-spacing: -0.02em; color: var(--color-charcoal); }
 .page-paths .paths-chips { display: grid; gap: 8px; margin-top: 16px; }
-.page-paths .paths-chips li { display: flex; gap: 12px; align-items: flex-start; padding: 10px 12px; border-radius: var(--radius-xl); border: 1px solid rgba(22, 15, 12, 0.08); background: var(--color-paper-white); transition: border-color var(--dur) var(--ease-out), background-color var(--dur) var(--ease-out); }
+.page-paths .paths-chips li { display: flex; gap: 12px; align-items: flex-start; padding: 10px 12px; border-radius: var(--radius-xl); border: 1px solid rgba(241, 237, 232, 0.08); background: var(--color-paper-white); transition: border-color var(--dur) var(--ease-out), background-color var(--dur) var(--ease-out); }
 .page-paths .paths-chips li.is-picked { border-color: var(--color-espresso); background: var(--color-linen); }
 .page-paths .paths-chip-dot { flex: none; width: 16px; height: 16px; margin-top: 2px; border-radius: 50%; border: 1px solid var(--color-stone); position: relative; }
 .page-paths .is-picked .paths-chip-dot { border-color: var(--color-espresso); }
@@ -57,14 +57,14 @@
 .page-paths .paths-blurb { margin-top: 12px; font-size: 20px; line-height: 28px; letter-spacing: -0.02em; color: var(--color-stone); }
 .page-paths .paths-level-meta { display: flex; align-items: flex-end; gap: 12px; margin-top: 32px; font-size: 14px; line-height: 21px; color: var(--color-stone); }
 .page-paths .paths-steps { display: inline-flex; align-items: flex-end; gap: 3px; height: 26px; }
-.page-paths .paths-steps i { width: 8px; border-radius: 2px; background: rgba(22, 15, 12, 0.1); }
+.page-paths .paths-steps i { width: 8px; border-radius: 2px; background: rgba(241, 237, 232, 0.1); }
 .page-paths .paths-steps i.is-on { background: var(--color-charcoal); }
 
 /* The trail: a snaking two-column list with an SVG line drawn behind the cards. */
 .page-paths .paths-trail { position: relative; }
 .page-paths .paths-trail-line { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; pointer-events: none; }
 .page-paths .paths-trail-line path { fill: none; stroke-linecap: round; stroke-linejoin: round; }
-.page-paths .paths-trail-bg { stroke: rgba(22, 15, 12, 0.08); stroke-width: 1.5; stroke-dasharray: 2 6; }
+.page-paths .paths-trail-bg { stroke: rgba(241, 237, 232, 0.08); stroke-width: 1.5; stroke-dasharray: 2 6; }
 .page-paths .paths-trail-draw { stroke: var(--color-warm-ash); stroke-width: 1.5; }
 .page-paths .paths-stops { position: relative; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 64px; row-gap: 48px; }
 .page-paths .paths-stop { grid-row: var(--row); grid-column: var(--col); position: relative; display: grid; gap: 6px; align-content: start; min-height: 132px; padding: 20px 20px 18px 48px; background: var(--color-paper-white); border-radius: var(--radius-cards); box-shadow: var(--shadow-subtle); }

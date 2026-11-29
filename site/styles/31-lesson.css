@@ -46,7 +46,7 @@
 
 .page-lesson .lesson-nav { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; padding-bottom: var(--section-gap); }
 .page-lesson .lesson-nav-card { display: flex; align-items: center; gap: 20px; padding: 28px 32px; background: var(--color-paper-white); border-radius: var(--radius-cards); box-shadow: var(--shadow-subtle); transition: background-color var(--dur-fast) linear; }
-.page-lesson .lesson-nav-card:hover { background: rgba(255, 255, 255, 0.6); }
+.page-lesson .lesson-nav-card:hover { background: rgba(255, 255, 255, 0.04); }
 .page-lesson .lesson-nav-card.is-next { grid-column: 2; justify-content: flex-end; text-align: right; }
 .page-lesson .lesson-nav-text { display: grid; gap: 8px; min-width: 0; }
 .page-lesson .lesson-nav-title { font-size: 24px; line-height: 1.25; letter-spacing: -0.03em; color: var(--color-charcoal); }
