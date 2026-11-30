@@ -247,3 +247,16 @@ test('unknown API routes and wrong methods get clear JSON errors', async () => {
   assert.equal((await request('/api/guide')).status, 405);
   assert.equal((await request('/api/config', {})).status, 405);
 });
+
+test('keepalive makes one small database read and reports whether accounts answered', async t => {
+  limits.ip.reset?.();
+  const calls = [];
+  t.mock.method(globalThis, 'fetch', async (url, options) => { calls.push({ url: String(url), options }); return json([]); });
+  const up = await request('/api/keepalive');
+  assert.equal(up.status, 200);
+  assert.deepEqual(up.body, { accounts: 'ok' });
+  assert.equal(calls.length, 1);
+  assert.match(calls[0].url, /\/rest\/v1\/learning_profiles\?select=user_id&limit=1$/);
+  t.mock.method(globalThis, 'fetch', async () => { throw new Error('offline'); });
+  assert.equal((await request('/api/keepalive')).status, 503);
+});

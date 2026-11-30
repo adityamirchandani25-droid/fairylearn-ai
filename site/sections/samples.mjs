@@ -10,7 +10,7 @@ export default function samples() {
   return `<section class="samples" aria-labelledby="samples-title">
   <div class="container">
     <header class="samples-head" data-reveal>
-      <h2 class="t-heading-md" id="samples-title">Sample lessons</h2>
+      <h2 class="t-heading-md" id="samples-title">Three free lessons: how AI works, using it well, using it fairly</h2>
       ${explore('/lessons', 'All lessons')}
     </header>
     <ul class="samples-grid">

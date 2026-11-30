@@ -203,6 +203,16 @@ const routes = {
   'GET /api/config': async () => ({ supabaseUrl: supabaseUrl || '', supabaseAnonKey: anonKey || '', aiLessonsEnabled: !!openAIKey }),
 
   // Returns the logged-in learner's saved answers, plan and description (or null if new).
+  // Free Supabase projects are paused after a week with no activity, which takes sign up and
+  // log in offline. Vercel calls this route once a day (see "crons" in vercel.json); the tiny
+  // database read counts as activity, so the project stays awake. It returns only whether the
+  // account service answered, never any data.
+  'GET /api/keepalive': async () => {
+    requireAccounts();
+    const response = await supabase('/rest/v1/learning_profiles?select=user_id&limit=1', `Bearer ${anonKey}`);
+    return { accounts: response.ok ? 'ok' : 'unavailable' };
+  },
+
   'GET /api/profile': async req => ({ profile: await loadProfile(await authenticate(req)) }),
 
   // Builds the learner's path and saves it with their answers in one step.
@@ -337,7 +347,7 @@ const routes = {
 // The learning app itself lives at /app.
 const siteFiles = JSON.parse(readFileSync(new URL('site-files.json', publicDir), 'utf8'));
 const files = { ...siteFiles, '/app': 'app.html', '/references.html': 'references.html', '/styles.css': 'styles.css', '/app.mjs': 'app.mjs', '/auth.mjs': 'auth.mjs', '/quiz.mjs': 'quiz.mjs', '/rewards.mjs': 'rewards.mjs', '/learning.mjs': 'learning.mjs', '/path-lessons.mjs': 'path-lessons.mjs', '/course.mjs': 'course.mjs', '/motion.mjs': 'motion.mjs', '/game-motion.mjs': 'game-motion.mjs', '/logo.png': 'fairylearn-logo.png' };
-const types = { html: 'text/html; charset=utf-8', css: 'text/css', mjs: 'text/javascript', js: 'text/javascript', png: 'image/png', webp: 'image/webp', svg: 'image/svg+xml', woff2: 'font/woff2', txt: 'text/plain; charset=utf-8', json: 'application/json' };
+const types = { html: 'text/html; charset=utf-8', css: 'text/css', mjs: 'text/javascript', js: 'text/javascript', png: 'image/png', webp: 'image/webp', svg: 'image/svg+xml', woff2: 'font/woff2', txt: 'text/plain; charset=utf-8', json: 'application/json', pdf: 'application/pdf' };
 
 // Serves one static file. Only GET and HEAD make sense for files. HEAD sends the headers
 // without the body.
